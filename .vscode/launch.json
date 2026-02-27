@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "DPI Engine (block YouTube)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/dpi_core/main_dpi.py",
+            "args": ["test_dpi.pcap", "output.pcap", "--block-app", "YouTube", "--block-ip", "192.168.1.50"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Packet Viewer",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/dpi_core/main.py",
+            "args": ["test_dpi.pcap"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Simple SNI Viewer",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/dpi_core/main_simple.py",
+            "args": ["test_dpi.pcap"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
